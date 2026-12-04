@@ -76,7 +76,7 @@ repository itself.
 
 | Project | Role | Docs |
 | --- | --- | --- |
-| [celestia-devtools](https://github.com/celestia-island/celestia-devtools) | Shared development toolchain: build recipes, linting, release gates | repository |
+| [celestia-devtools](https://github.com/celestia-island/celestia-devtools) | Shared development toolchain: build recipes, linting, release gates — the discipline layer for developing with many concurrent AI agents | [dev.docs.celestia.world](https://dev.docs.celestia.world) |
 | [cherino](https://github.com/celestia-island/cherino) | Sandboxed container abstraction for agent execution | repository |
 | [celestia-artifacts](https://github.com/celestia-island/celestia-artifacts) | Public binary and image artifact hosting for releases | repository |
 | celestia-integration | Cross-repo integration tests for the whole loop | — |

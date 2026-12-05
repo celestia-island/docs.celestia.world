@@ -75,7 +75,7 @@ celestia-island 플랫폼의 저장소와 제품 전체 목록을 계층별로 �
 
 | 프로젝트 | 역할 | 문서 |
 | --- | --- | --- |
-| [celestia-devtools](https://github.com/celestia-island/celestia-devtools) | 공유 개발 툴체인: 빌드 레시피, 린팅, 릴리스 게이트 | 저장소 |
+| [celestia-devtools](https://github.com/celestia-island/celestia-devtools) | 공유 개발 툴체인: 빌드 레시피, 린팅, 릴리스 게이트 | [dev.docs.celestia.world](https://dev.docs.celestia.world) |
 | [cherino](https://github.com/celestia-island/cherino) | 에이전트 실행을 위한 샌드박스 컨테이너 추상화 | 저장소 |
 | [celestia-artifacts](https://github.com/celestia-island/celestia-artifacts) | 릴리스용 공개 바이너리 및 이미지 아티팩트 호스팅 | 저장소 |
 | celestia-integration | 루프 전체를 위한 저장소 간 통합 테스트 | — |

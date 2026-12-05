@@ -76,7 +76,7 @@ documentado no próprio repositório, o que exige acesso a ele.
 
 | Projeto | Papel | Docs |
 | --- | --- | --- |
-| [celestia-devtools](https://github.com/celestia-island/celestia-devtools) | Toolchain de desenvolvimento compartilhado: receitas de build, linting, portões de release | repositório |
+| [celestia-devtools](https://github.com/celestia-island/celestia-devtools) | Toolchain de desenvolvimento compartilhado: receitas de build, linting, portões de release | [dev.docs.celestia.world](https://dev.docs.celestia.world) |
 | [cherino](https://github.com/celestia-island/cherino) | Abstração de contêiner em sandbox para a execução de agentes | repositório |
 | [celestia-artifacts](https://github.com/celestia-island/celestia-artifacts) | Hospedagem pública de binários e imagens para releases | repositório |
 | celestia-integration | Testes de integração entre repositórios para todo o ciclo | — |

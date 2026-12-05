@@ -76,7 +76,7 @@ Repositories mit einer Dokumentationsseite tragen ihre eigenen
 
 | Projekt | Rolle | Doku |
 | --- | --- | --- |
-| [celestia-devtools](https://github.com/celestia-island/celestia-devtools) | Gemeinsame Entwicklungstoolchain: Build-Rezepte, Linting, Release-Gates | Repository |
+| [celestia-devtools](https://github.com/celestia-island/celestia-devtools) | Gemeinsame Entwicklungstoolchain: Build-Rezepte, Linting, Release-Gates | [dev.docs.celestia.world](https://dev.docs.celestia.world) |
 | [cherino](https://github.com/celestia-island/cherino) | Sandbox-Container-Abstraktion für Agentenausführung | Repository |
 | [celestia-artifacts](https://github.com/celestia-island/celestia-artifacts) | Öffentliches Hosting von Binär- und Image-Artefakten für Releases | Repository |
 | celestia-integration | Repo-übergreifende Integrationstests für den gesamten Regelkreis | — |

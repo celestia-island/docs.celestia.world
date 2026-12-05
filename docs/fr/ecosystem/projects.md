@@ -76,7 +76,7 @@ dans le dépôt lui-même, ce qui suppose d'y avoir accès.
 
 | Projet | Rôle | Docs |
 | --- | --- | --- |
-| [celestia-devtools](https://github.com/celestia-island/celestia-devtools) | Chaîne d'outils de développement partagée : recettes de build, linting, portes de release | [dev.docs.celestia.world](https://dev.docs.celestia.world) |
+| [celestia-devtools](https://github.com/celestia-island/celestia-devtools) | Chaîne d'outils de développement partagée : recettes de build, linting, portes de release — la couche de discipline pour développer avec de nombreux agents IA concurrents | [dev.docs.celestia.world](https://dev.docs.celestia.world) |
 | [cherino](https://github.com/celestia-island/cherino) | Abstraction de conteneurs sandboxés pour l'exécution d'agents | dépôt |
 | [celestia-artifacts](https://github.com/celestia-island/celestia-artifacts) | Hébergement public des binaires et images d'artefacts pour les releases | dépôt |
 | celestia-integration | Tests d'intégration inter-dépôts pour la boucle entière | — |

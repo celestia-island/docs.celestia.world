@@ -71,7 +71,7 @@ celestia-island 平台倉庫與產品的清單，按層分組。帶連結的名�
 
 | 專案 | 角色 | 文件 |
 | --- | --- | --- |
-| [celestia-devtools](https://github.com/celestia-island/celestia-devtools) | 共享開發工具鏈：構建配方、lint、發布閘門 | [dev.docs.celestia.world](https://dev.docs.celestia.world) |
+| [celestia-devtools](https://github.com/celestia-island/celestia-devtools) | 共享開發工具鏈：構建配方、lint、發布閘門——面向高並發 AI agents 開發的紀律層 | [dev.docs.celestia.world](https://dev.docs.celestia.world) |
 | [cherino](https://github.com/celestia-island/cherino) | 供智能體執行使用的沙箱化容器抽象 | 倉庫內 |
 | [celestia-artifacts](https://github.com/celestia-island/celestia-artifacts) | 發布用的公開二進位檔與映像產物託管 | 倉庫內 |
 | celestia-integration | 全閉環的跨倉整合測試 | — |

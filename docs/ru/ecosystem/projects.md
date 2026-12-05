@@ -76,7 +76,7 @@
 
 | Проект | Роль | Документация |
 | --- | --- | --- |
-| [celestia-devtools](https://github.com/celestia-island/celestia-devtools) | Общий инструментарий разработки: рецепты сборки, линтинг, релизные шлюзы | [dev.docs.celestia.world](https://dev.docs.celestia.world) |
+| [celestia-devtools](https://github.com/celestia-island/celestia-devtools) | Общий инструментарий разработки: рецепты сборки, линтинг, релизные шлюзы — уровень дисциплины для разработки силами множества параллельных ИИ-агентов | [dev.docs.celestia.world](https://dev.docs.celestia.world) |
 | [cherino](https://github.com/celestia-island/cherino) | Абстракция изолированных контейнеров для выполнения агентов | репозиторий |
 | [celestia-artifacts](https://github.com/celestia-island/celestia-artifacts) | Публичный хостинг бинарных артефактов и образов для релизов | репозиторий |
 | celestia-integration | Межрепозиторные интеграционные тесты для всего цикла | — |

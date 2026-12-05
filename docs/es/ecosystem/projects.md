@@ -76,7 +76,7 @@ se documenta dentro del propio repositorio, lo que exige acceso a él.
 
 | Proyecto | Rol | Docs |
 | --- | --- | --- |
-| [celestia-devtools](https://github.com/celestia-island/celestia-devtools) | Cadena de herramientas de desarrollo compartida: recetas de compilación, linting, puertas de publicación | [dev.docs.celestia.world](https://dev.docs.celestia.world) |
+| [celestia-devtools](https://github.com/celestia-island/celestia-devtools) | Cadena de herramientas de desarrollo compartida: recetas de compilación, linting, puertas de publicación — la capa de disciplina para desarrollar con muchos agentes de IA concurrentes | [dev.docs.celestia.world](https://dev.docs.celestia.world) |
 | [cherino](https://github.com/celestia-island/cherino) | Abstracción de contenedores aislados para la ejecución de agentes | repositorio |
 | [celestia-artifacts](https://github.com/celestia-island/celestia-artifacts) | Alojamiento público de binarios e imágenes para las publicaciones | repositorio |
 | celestia-integration | Pruebas de integración entre repositorios para todo el bucle | — |

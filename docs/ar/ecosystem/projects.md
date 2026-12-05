@@ -74,7 +74,7 @@
 
 | المشروع | الدور | التوثيق |
 | --- | --- | --- |
-| [celestia-devtools](https://github.com/celestia-island/celestia-devtools) | سلسلة التطوير المشتركة: وصفات البناء، والفحص، وبوابات الإصدار | [dev.docs.celestia.world](https://dev.docs.celestia.world) |
+| [celestia-devtools](https://github.com/celestia-island/celestia-devtools) | سلسلة التطوير المشتركة: وصفات البناء، والفحص، وبوابات الإصدار — طبقة الانضباط للتطوير بالتوازي مع العديد من وكلاء الذكاء الاصطناعي | [dev.docs.celestia.world](https://dev.docs.celestia.world) |
 | [cherino](https://github.com/celestia-island/cherino) | تجريد حاويات معزولة لتنفيذ الوكلاء | المستودع |
 | [celestia-artifacts](https://github.com/celestia-island/celestia-artifacts) | استضافة عامة للملفات التنفيذية والصور للمشاريع | المستودع |
 | celestia-integration | اختبارات تكامل عابرة للمستودعات تشمل الحلقة كلها | — |

@@ -71,7 +71,7 @@ celestia-island 平台仓库与产品的全量清单，按层分组。带链接�
 
 | 项目 | 角色 | 文档 |
 | --- | --- | --- |
-| [celestia-devtools](https://github.com/celestia-island/celestia-devtools) | 共享开发工具链：构建配方、lint、发布门禁 | [dev.docs.celestia.world](https://dev.docs.celestia.world) |
+| [celestia-devtools](https://github.com/celestia-island/celestia-devtools) | 共享开发工具链：构建配方、lint、发布门禁——面向高并发 AI agents 开发的纪律层 | [dev.docs.celestia.world](https://dev.docs.celestia.world) |
 | [cherino](https://github.com/celestia-island/cherino) | 面向智能体执行的沙箱化容器抽象 | 仓库内 |
 | [celestia-artifacts](https://github.com/celestia-island/celestia-artifacts) | 面向发布的公共二进制与镜像产物托管 | 仓库内 |
 | celestia-integration | 覆盖整个闭环的跨仓集成测试 | — |

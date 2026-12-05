@@ -76,7 +76,7 @@ celestia-island のプラットフォームリポジトリと製品の完全な�
 
 | プロジェクト | 役割 | ドキュメント |
 | --- | --- | --- |
-| [celestia-devtools](https://github.com/celestia-island/celestia-devtools) | 共有開発ツールチェーン: ビルドレシピ、リンティング、リリースゲート | [dev.docs.celestia.world](https://dev.docs.celestia.world) |
+| [celestia-devtools](https://github.com/celestia-island/celestia-devtools) | 共有開発ツールチェーン: ビルドレシピ、リンティング、リリースゲート —— 多数の AI エージェントが並行して開発するための規律レイヤー | [dev.docs.celestia.world](https://dev.docs.celestia.world) |
 | [cherino](https://github.com/celestia-island/cherino) | エージェント実行のためのサンドボックス化されたコンテナ抽象 | リポジトリ内 |
 | [celestia-artifacts](https://github.com/celestia-island/celestia-artifacts) | リリース用バイナリとイメージ成果物の公開ホスティング | リポジトリ内 |
 | celestia-integration | ループ全体を対象としたクロスリポジトリ統合テスト | — |

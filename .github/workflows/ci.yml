@@ -40,7 +40,7 @@ jobs:
       - uses: actions/checkout@v7
         with:
           repository: celestia-island/lagrange
-          ref: v0.3.39
+          ref: v0.3.43
           path: lagrange
 
       - uses: dtolnay/rust-toolchain@stable
@@ -53,10 +53,11 @@ jobs:
 
       - run: pnpm --dir lagrange/packages/webui install --no-frozen-lockfile
       - run: pnpm --dir lagrange/packages/webui build:docs:all
+      # LAGRANGE_WEBUI_STRICT (lagrange #237): a skipped or failed webui lane is a build failure.
       - name: Build docs through the hikari webui lane
         run: >
           cd lagrange
-          && LAGRANGE_SKIP_LIVE=1 cargo run --release -- build
+          && LAGRANGE_SKIP_LIVE=1 LAGRANGE_WEBUI_STRICT=1 cargo run --release -- build
           --src "$GITHUB_WORKSPACE/docs" --out "$GITHUB_WORKSPACE/_site"
 
       - name: Set CNAME

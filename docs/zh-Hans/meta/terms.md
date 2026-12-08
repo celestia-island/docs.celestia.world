@@ -4,7 +4,7 @@
 
 ## 1. 服务提供者
 
-服务由 【运营者名称】（联系邮箱：【联系邮箱】） 提供。这些是体验阶段的软件：范围、功能与可用性都可能变化。源代码由各项目按各自的许可发布——参见[商业许可](./commercial-licensing.md)。
+服务由 Celestia（联系邮箱：contact@celestia.world） 提供。这些是体验阶段的软件：范围、功能与可用性都可能变化。源代码由各项目按各自的许可发布——参见[商业许可](./commercial-licensing.md)。
 
 ## 2. 你的账号
 
@@ -48,7 +48,7 @@ celestia-island 项目的源代码按各仓库自身的许可发布——除非�
 
 ## 12. 联系方式
 
-对本条款的疑问：【运营者名称】（联系邮箱：【联系邮箱】）。你也可以在相关的[celestia-island](https://github.com/celestia-island) 仓库中提交 issue。私下报告安全问题见[安全策略](security.md)。
+对本条款的疑问：Celestia（联系邮箱：contact@celestia.world）。你也可以在相关的[celestia-island](https://github.com/celestia-island) 仓库中提交 issue。私下报告安全问题见[安全策略](security.md)。
 
 ## 深入阅读
 

@@ -4,7 +4,7 @@ Estes termos regem o **teste por convite** da celestia-island — os serviços s
 
 ## 1. Quem fornece o serviço
 
-Os serviços são fornecidos por 【运营者名称】（e-mail de contato: 【联系邮箱】）. São softwares em fase de teste: o escopo, as funcionalidades e a disponibilidade podem mudar. O código-fonte é publicado pelos projetos sob suas próprias licenças — consulte [Licenciamento Comercial](./commercial-licensing.md).
+Os serviços são fornecidos por Celestia（e-mail de contato: contact@celestia.world）. São softwares em fase de teste: o escopo, as funcionalidades e a disponibilidade podem mudar. O código-fonte é publicado pelos projetos sob suas próprias licenças — consulte [Licenciamento Comercial](./commercial-licensing.md).
 
 ## 2. Sua conta
 
@@ -48,7 +48,7 @@ Este acordo é regido pelas leis de PRC.
 
 ## 12. Contato
 
-Dúvidas sobre estes termos: 【运营者名称】（e-mail de contato: 【联系邮箱】）. Você também pode abrir uma issue no repositório pertinente da [celestia-island](https://github.com/celestia-island). Consulte também a [Política de Segurança](security.md) para relatar vulnerabilidades de forma confidencial.
+Dúvidas sobre estes termos: Celestia（e-mail de contato: contact@celestia.world）. Você também pode abrir uma issue no repositório pertinente da [celestia-island](https://github.com/celestia-island). Consulte também a [Política de Segurança](security.md) para relatar vulnerabilidades de forma confidencial.
 
 ## Onde aprofundar
 

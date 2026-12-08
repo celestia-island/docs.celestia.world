@@ -2,7 +2,7 @@
 
 ## 1. Champ d'application et responsable
 
-La présente politique couvre les services de l'**essai sur invitation** de celestia-island sous `*.celestia.world` — le panneau de discussion de shittim-chest, le panneau d'administration de l'API cloud d'arona et les intégrations de discussion que vous y connectez — et décrit ce qu'ils collectent, pourquoi et pendant combien de temps ; les sites tiers et les fournisseurs de modèles auxquels vous accédez par leur intermédiaire relèvent de leurs propres politiques. Le responsable du traitement est 【运营者名称】（e-mail de contact : 【联系邮箱】）.
+La présente politique couvre les services de l'**essai sur invitation** de celestia-island sous `*.celestia.world` — le panneau de discussion de shittim-chest, le panneau d'administration de l'API cloud d'arona et les intégrations de discussion que vous y connectez — et décrit ce qu'ils collectent, pourquoi et pendant combien de temps ; les sites tiers et les fournisseurs de modèles auxquels vous accédez par leur intermédiaire relèvent de leurs propres politiques. Le responsable du traitement est Celestia（e-mail de contact : contact@celestia.world）.
 
 ## 2. Ce que nous collectons
 
@@ -53,4 +53,4 @@ Vous devez avoir au moins 14 ans pour utiliser ce service.
 
 ## 12. Modifications et contact
 
-Nous pouvons mettre à jour la présente politique pendant l'essai ; les modifications substantielles sont annoncées dans le panneau ou dans les dépôts concernés, et la poursuite de l'utilisation après une modification vaut acceptation. Questions : 【运营者名称】（e-mail de contact : 【联系邮箱】）, ou ouvrez un ticket dans le dépôt [celestia-island](https://github.com/celestia-island) concerné. Voir aussi les [Conditions d'utilisation](./terms.md), qui régissent l'usage de l'essai.
+Nous pouvons mettre à jour la présente politique pendant l'essai ; les modifications substantielles sont annoncées dans le panneau ou dans les dépôts concernés, et la poursuite de l'utilisation après une modification vaut acceptation. Questions : Celestia（e-mail de contact : contact@celestia.world）, ou ouvrez un ticket dans le dépôt [celestia-island](https://github.com/celestia-island) concerné. Voir aussi les [Conditions d'utilisation](./terms.md), qui régissent l'usage de l'essai.

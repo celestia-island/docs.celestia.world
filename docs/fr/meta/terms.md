@@ -4,7 +4,7 @@ Les présentes conditions régissent l'**essai sur invitation** de celestia-isla
 
 ## 1. Qui fournit le service
 
-Les services sont fournis par 【运营者名称】（e-mail de contact : 【联系邮箱】）. Il s'agit de logiciels en phase d'essai : leur périmètre, leurs fonctionnalités et leur disponibilité peuvent évoluer. Le code source est publié par les projets sous leurs propres licences — voir [Licences commerciales](./commercial-licensing.md).
+Les services sont fournis par Celestia（e-mail de contact : contact@celestia.world）. Il s'agit de logiciels en phase d'essai : leur périmètre, leurs fonctionnalités et leur disponibilité peuvent évoluer. Le code source est publié par les projets sous leurs propres licences — voir [Licences commerciales](./commercial-licensing.md).
 
 ## 2. Votre compte
 
@@ -48,7 +48,7 @@ Le présent accord est régi par le droit de PRC.
 
 ## 12. Contact
 
-Questions sur ces conditions : 【运营者名称】（e-mail de contact : 【联系邮箱】）. Vous pouvez également ouvrir un ticket dans le dépôt [celestia-island](https://github.com/celestia-island) concerné. Voir aussi la [Politique de sécurité](security.md) pour signaler des vulnérabilités en privé.
+Questions sur ces conditions : Celestia（e-mail de contact : contact@celestia.world）. Vous pouvez également ouvrir un ticket dans le dépôt [celestia-island](https://github.com/celestia-island) concerné. Voir aussi la [Politique de sécurité](security.md) pour signaler des vulnérabilités en privé.
 
 ## Pour aller plus loin
 

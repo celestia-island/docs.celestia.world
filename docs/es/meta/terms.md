@@ -4,7 +4,7 @@ Estas condiciones rigen la **prueba por invitación** de celestia-island — los
 
 ## 1. Quién presta el servicio
 
-Los servicios los presta 【运营者名称】（correo de contacto: 【联系邮箱】）. Son software en fase de prueba: su alcance, sus funciones y su disponibilidad pueden cambiar. El código fuente lo publican los proyectos bajo sus propias licencias — véase [Licencias comerciales](./commercial-licensing.md).
+Los servicios los presta Celestia（correo de contacto: contact@celestia.world）. Son software en fase de prueba: su alcance, sus funciones y su disponibilidad pueden cambiar. El código fuente lo publican los proyectos bajo sus propias licencias — véase [Licencias comerciales](./commercial-licensing.md).
 
 ## 2. Tu cuenta
 
@@ -48,7 +48,7 @@ Este acuerdo se rige por las leyes de PRC.
 
 ## 12. Contacto
 
-Consultas sobre estas condiciones: 【运营者名称】（correo de contacto: 【联系邮箱】）. También puedes abrir una incidencia en el repositorio [celestia-island](https://github.com/celestia-island) correspondiente. Véase también la [Política de seguridad](security.md) para notificar vulnerabilidades de forma privada.
+Consultas sobre estas condiciones: Celestia（correo de contacto: contact@celestia.world）. También puedes abrir una incidencia en el repositorio [celestia-island](https://github.com/celestia-island) correspondiente. Véase también la [Política de seguridad](security.md) para notificar vulnerabilidades de forma privada.
 
 ## Para profundizar
 

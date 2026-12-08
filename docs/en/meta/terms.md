@@ -4,7 +4,7 @@ These terms cover the celestia-island **invited trial** — the services under `
 
 ## 1. Who provides the service
 
-The services are provided by 【运营者名称】 (【联系邮箱】). They are trial-stage software: scope, features, and availability may change. Source code is published by the projects under their own licenses — see [Commercial Licensing](./commercial-licensing.md).
+The services are provided by Celestia (contact@celestia.world). They are trial-stage software: scope, features, and availability may change. Source code is published by the projects under their own licenses — see [Commercial Licensing](./commercial-licensing.md).
 
 ## 2. Your account
 
@@ -48,7 +48,7 @@ This agreement is governed by the laws of PRC.
 
 ## 12. Contact
 
-Questions about these terms: 【运营者名称】 (【联系邮箱】). You can also open an issue in the relevant [celestia-island](https://github.com/celestia-island) repository. See also the [Security policy](security.md) for reporting vulnerabilities privately.
+Questions about these terms: Celestia (contact@celestia.world). You can also open an issue in the relevant [celestia-island](https://github.com/celestia-island) repository. See also the [Security policy](security.md) for reporting vulnerabilities privately.
 
 ## Where to go deeper
 

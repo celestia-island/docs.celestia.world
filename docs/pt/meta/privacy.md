@@ -2,7 +2,7 @@
 
 ## 1. Escopo e controlador
 
-Esta política abrange os serviços de **teste por convite** da celestia-island sob `*.celestia.world` — o painel de conversa do shittim-chest, o painel de administração da API em nuvem do arona e as integrações de conversa que você conecta a eles — e descreve o que eles coletam, por quê e por quanto tempo; sites de terceiros e fornecedores de modelos acessados por meio deles têm suas próprias políticas. O controlador é 【运营者名称】（e-mail de contato: 【联系邮箱】）.
+Esta política abrange os serviços de **teste por convite** da celestia-island sob `*.celestia.world` — o painel de conversa do shittim-chest, o painel de administração da API em nuvem do arona e as integrações de conversa que você conecta a eles — e descreve o que eles coletam, por quê e por quanto tempo; sites de terceiros e fornecedores de modelos acessados por meio deles têm suas próprias políticas. O controlador é Celestia（e-mail de contato: contact@celestia.world）.
 
 ## 2. O que coletamos
 
@@ -53,4 +53,4 @@ Você deve ter pelo menos 14 anos para usar este serviço.
 
 ## 12. Alterações e contato
 
-Podemos atualizar esta política durante o teste; alterações relevantes são anunciadas no painel ou nos repositórios pertinentes, e o uso continuado após uma alteração constitui aceitação. Dúvidas: 【运营者名称】（e-mail de contato: 【联系邮箱】）, ou abra uma issue no repositório pertinente da [celestia-island](https://github.com/celestia-island). Consulte também os [Termos de Serviço](./terms.md), que regem o uso do teste.
+Podemos atualizar esta política durante o teste; alterações relevantes são anunciadas no painel ou nos repositórios pertinentes, e o uso continuado após uma alteração constitui aceitação. Dúvidas: Celestia（e-mail de contato: contact@celestia.world）, ou abra uma issue no repositório pertinente da [celestia-island](https://github.com/celestia-island). Consulte também os [Termos de Serviço](./terms.md), que regem o uso do teste.

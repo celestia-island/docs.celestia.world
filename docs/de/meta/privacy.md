@@ -2,7 +2,7 @@
 
 ## 1. Geltungsbereich und Verantwortlicher
 
-Diese Erklärung gilt für die Dienste der **Einladungs-Testphase** von celestia-island unter `*.celestia.world` — das Chat-Panel von shittim-chest, das Verwaltungspanel der arona-Cloud-API und die Chat-Integrationen, die Sie damit verbinden — und beschreibt, welche Daten sie erheben, zu welchem Zweck und wie lange; für die Websites Dritter und Modellanbieter, die Sie über sie erreichen, gelten deren eigene Erklärungen. Verantwortlicher ist 【运营者名称】（Kontakt-E-Mail: 【联系邮箱】）.
+Diese Erklärung gilt für die Dienste der **Einladungs-Testphase** von celestia-island unter `*.celestia.world` — das Chat-Panel von shittim-chest, das Verwaltungspanel der arona-Cloud-API und die Chat-Integrationen, die Sie damit verbinden — und beschreibt, welche Daten sie erheben, zu welchem Zweck und wie lange; für die Websites Dritter und Modellanbieter, die Sie über sie erreichen, gelten deren eigene Erklärungen. Verantwortlicher ist Celestia（Kontakt-E-Mail: contact@celestia.world）.
 
 ## 2. Welche Daten wir erheben
 
@@ -53,4 +53,4 @@ Sie müssen mindestens 14 Jahre alt sein, um diesen Dienst zu nutzen.
 
 ## 12. Änderungen und Kontakt
 
-Wir können diese Erklärung während der Testphase aktualisieren; wesentliche Änderungen werden im Panel oder in den betreffenden Repositories bekannt gegeben, und die weitere Nutzung nach einer Änderung gilt als Zustimmung. Fragen: 【运营者名称】（Kontakt-E-Mail: 【联系邮箱】）, oder eröffnen Sie ein Issue im betreffenden [celestia-island](https://github.com/celestia-island)-Repository. Siehe auch die [Nutzungsbedingungen](./terms.md), die die Nutzung der Testphase regeln.
+Wir können diese Erklärung während der Testphase aktualisieren; wesentliche Änderungen werden im Panel oder in den betreffenden Repositories bekannt gegeben, und die weitere Nutzung nach einer Änderung gilt als Zustimmung. Fragen: Celestia（Kontakt-E-Mail: contact@celestia.world）, oder eröffnen Sie ein Issue im betreffenden [celestia-island](https://github.com/celestia-island)-Repository. Siehe auch die [Nutzungsbedingungen](./terms.md), die die Nutzung der Testphase regeln.

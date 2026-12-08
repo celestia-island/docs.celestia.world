@@ -4,7 +4,7 @@
 
 ## 1. 서비스 제공자
 
-본 서비스는 【运营者名称】（연락처 이메일: 【联系邮箱】）가 제공합니다. 본 서비스는 체험 단계의 소프트웨어이며, 그 범위와 기능 및 가용성은 변경될 수 있습니다. 소스 코드는 각 프로젝트가 자체 라이선스에 따라 공개하며, 자세한 내용은 [상용 라이선스](./commercial-licensing.md)를 참조하십시오.
+본 서비스는 Celestia（연락처 이메일: contact@celestia.world）가 제공합니다. 본 서비스는 체험 단계의 소프트웨어이며, 그 범위와 기능 및 가용성은 변경될 수 있습니다. 소스 코드는 각 프로젝트가 자체 라이선스에 따라 공개하며, 자세한 내용은 [상용 라이선스](./commercial-licensing.md)를 참조하십시오.
 
 ## 2. 귀하의 계정
 
@@ -48,7 +48,7 @@ celestia-island 프로젝트의 소스 코드는 저장소별 라이선스에 �
 
 ## 12. 문의처
 
-본 약관에 관한 문의: 【运营者名称】（연락처 이메일: 【联系邮箱】）. 관련 [celestia-island](https://github.com/celestia-island) 저장소에 이슈를 등록하셔도 됩니다. 취약점을 비공개로 신고하는 방법은 [보안 정책](security.md)을 참조하십시오.
+본 약관에 관한 문의: Celestia（연락처 이메일: contact@celestia.world）. 관련 [celestia-island](https://github.com/celestia-island) 저장소에 이슈를 등록하셔도 됩니다. 취약점을 비공개로 신고하는 방법은 [보안 정책](security.md)을 참조하십시오.
 
 ## 자세히 알아보기
 

@@ -4,7 +4,7 @@ Diese Bedingungen gelten für die **Einladungs-Testphase** von celestia-island �
 
 ## 1. Wer den Dienst bereitstellt
 
-Die Dienste werden bereitgestellt von 【运营者名称】（Kontakt-E-Mail: 【联系邮箱】）. Es handelt sich um Software in der Testphase: Umfang, Funktionen und Verfügbarkeit können sich ändern. Der Quellcode wird von den Projekten unter ihren jeweiligen Lizenzen veröffentlicht — siehe [Kommerzielle Lizenzierung](./commercial-licensing.md).
+Die Dienste werden bereitgestellt von Celestia（Kontakt-E-Mail: contact@celestia.world）. Es handelt sich um Software in der Testphase: Umfang, Funktionen und Verfügbarkeit können sich ändern. Der Quellcode wird von den Projekten unter ihren jeweiligen Lizenzen veröffentlicht — siehe [Kommerzielle Lizenzierung](./commercial-licensing.md).
 
 ## 2. Ihr Konto
 
@@ -48,7 +48,7 @@ Dieses Abkommen unterliegt dem Recht von PRC.
 
 ## 12. Kontakt
 
-Fragen zu diesen Bedingungen: 【运营者名称】（Kontakt-E-Mail: 【联系邮箱】）. Sie können auch ein Issue im betreffenden [celestia-island](https://github.com/celestia-island)-Repository eröffnen. Das private Melden von Sicherheitslücken ist in der [Sicherheitsrichtlinie](security.md) beschrieben.
+Fragen zu diesen Bedingungen: Celestia（Kontakt-E-Mail: contact@celestia.world）. Sie können auch ein Issue im betreffenden [celestia-island](https://github.com/celestia-island)-Repository eröffnen. Das private Melden von Sicherheitslücken ist in der [Sicherheitsrichtlinie](security.md) beschrieben.
 
 ## Weiterführende Informationen
 

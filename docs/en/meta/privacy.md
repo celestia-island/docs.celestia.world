@@ -2,7 +2,7 @@
 
 ## 1. Scope and controller
 
-This policy covers the celestia-island **invited trial** services under `*.celestia.world` — the shittim-chest chat panel, the arona cloud API admin panel, and the chat integrations you connect to them — and describes what they collect, why, and for how long; third-party sites and model providers you reach through them have their own policies. The controller is 【运营者名称】 (【联系邮箱】).
+This policy covers the celestia-island **invited trial** services under `*.celestia.world` — the shittim-chest chat panel, the arona cloud API admin panel, and the chat integrations you connect to them — and describes what they collect, why, and for how long; third-party sites and model providers you reach through them have their own policies. The controller is Celestia (contact@celestia.world).
 
 ## 2. What we collect
 
@@ -53,4 +53,4 @@ You must be at least 14 years old to use this service.
 
 ## 12. Changes and contact
 
-We may update this policy during the trial; material changes are announced in the panel or in the relevant repositories, and continued use after a change constitutes acceptance. Questions: 【运营者名称】 (【联系邮箱】), or open an issue in the relevant [celestia-island](https://github.com/celestia-island) repository. See also the [Terms of Service](./terms.md), which govern use of the trial.
+We may update this policy during the trial; material changes are announced in the panel or in the relevant repositories, and continued use after a change constitutes acceptance. Questions: Celestia (contact@celestia.world), or open an issue in the relevant [celestia-island](https://github.com/celestia-island) repository. See also the [Terms of Service](./terms.md), which govern use of the trial.

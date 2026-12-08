@@ -2,7 +2,7 @@
 
 ## 1. Alcance y responsable
 
-Esta política abarca los servicios de la **prueba por invitación** de celestia-island bajo `*.celestia.world` — el panel de chat de shittim-chest, el panel de administración de la API en la nube de arona y las integraciones de chat que conectes a ellos — y describe qué recogen, con qué finalidad y durante cuánto tiempo; los sitios de terceros y los proveedores de modelos a los que accedes a través de ellos tienen sus propias políticas. El responsable es 【运营者名称】（correo de contacto: 【联系邮箱】）.
+Esta política abarca los servicios de la **prueba por invitación** de celestia-island bajo `*.celestia.world` — el panel de chat de shittim-chest, el panel de administración de la API en la nube de arona y las integraciones de chat que conectes a ellos — y describe qué recogen, con qué finalidad y durante cuánto tiempo; los sitios de terceros y los proveedores de modelos a los que accedes a través de ellos tienen sus propias políticas. El responsable es Celestia（correo de contacto: contact@celestia.world）.
 
 ## 2. Qué datos recogemos
 
@@ -53,4 +53,4 @@ Debes tener al menos 14 años para usar este servicio.
 
 ## 12. Cambios y contacto
 
-Podemos actualizar esta política durante la prueba; los cambios sustanciales se anuncian en el panel o en los repositorios correspondientes, y el uso continuado tras un cambio constituye aceptación. Consultas: 【运营者名称】（correo de contacto: 【联系邮箱】）, o abre una incidencia en el repositorio [celestia-island](https://github.com/celestia-island) correspondiente. Véanse también las [Condiciones del servicio](./terms.md), que rigen el uso de la prueba.
+Podemos actualizar esta política durante la prueba; los cambios sustanciales se anuncian en el panel o en los repositorios correspondientes, y el uso continuado tras un cambio constituye aceptación. Consultas: Celestia（correo de contacto: contact@celestia.world）, o abre una incidencia en el repositorio [celestia-island](https://github.com/celestia-island) correspondiente. Véanse también las [Condiciones del servicio](./terms.md), que rigen el uso de la prueba.

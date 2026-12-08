@@ -4,7 +4,7 @@
 
 ## 1. 服務提供者
 
-服務由 【运营者名称】（聯絡郵箱：【联系邮箱】） 提供。這些是體驗階段的軟體：範圍、功能與可用性均可能變動。原始碼由各專案依各自的授權條款發布——請參閱[商業授權](./commercial-licensing.md)。
+服務由 Celestia（聯絡郵箱：contact@celestia.world） 提供。這些是體驗階段的軟體：範圍、功能與可用性均可能變動。原始碼由各專案依各自的授權條款發布——請參閱[商業授權](./commercial-licensing.md)。
 
 ## 2. 你的帳號
 
@@ -48,7 +48,7 @@ celestia-island 專案的原始碼依各儲存庫自身的授權條款發布—�
 
 ## 12. 聯絡方式
 
-關於本條款的疑問：【运营者名称】（聯絡郵箱：【联系邮箱】）。你亦可在相關的 [celestia-island](https://github.com/celestia-island) 儲存庫中提出 issue。私下通報安全漏洞請參閱[安全政策](security.md)。
+關於本條款的疑問：Celestia（聯絡郵箱：contact@celestia.world）。你亦可在相關的 [celestia-island](https://github.com/celestia-island) 儲存庫中提出 issue。私下通報安全漏洞請參閱[安全政策](security.md)。
 
 ## 延伸閱讀
 

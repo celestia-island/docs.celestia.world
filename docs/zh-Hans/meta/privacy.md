@@ -2,7 +2,7 @@
 
 ## 1. 适用范围与控制者
 
-本政策涵盖 celestia-island 在 `*.celestia.world` 下的**受邀体验**服务——shittim-chest 聊天面板、arona 云 API 管理面板，以及你接入的聊天集成——并说明它们收集什么、为什么收集、保留多久；你经它们接触的第三方站点与模型供应商适用其自身政策。控制者是 【运营者名称】（联系邮箱：【联系邮箱】）。
+本政策涵盖 celestia-island 在 `*.celestia.world` 下的**受邀体验**服务——shittim-chest 聊天面板、arona 云 API 管理面板，以及你接入的聊天集成——并说明它们收集什么、为什么收集、保留多久；你经它们接触的第三方站点与模型供应商适用其自身政策。控制者是 Celestia（联系邮箱：contact@celestia.world）。
 
 ## 2. 我们收集的数据
 
@@ -53,4 +53,4 @@
 
 ## 12. 变更与联系方式
 
-本政策在体验期间可能更新；重大变更会在面板或相关仓库中公告，变更后继续使用即构成接受。疑问请联系：【运营者名称】（联系邮箱：【联系邮箱】），或在相关的[celestia-island](https://github.com/celestia-island) 仓库中提交 issue。另见[服务条款](./terms.md)，使用体验服务受其约束。
+本政策在体验期间可能更新；重大变更会在面板或相关仓库中公告，变更后继续使用即构成接受。疑问请联系：Celestia（联系邮箱：contact@celestia.world），或在相关的[celestia-island](https://github.com/celestia-island) 仓库中提交 issue。另见[服务条款](./terms.md)，使用体验服务受其约束。

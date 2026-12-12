@@ -11,6 +11,22 @@
 [![GitHub](https://img.shields.io/badge/github-celestia--island%2Fdocs.celestia.world-blue.svg)](https://github.com/celestia-island/docs.celestia.world)
 
 </div>
+
+<div align="center">
+
+**English** ·
+[简体中文](./docs/zh-Hans/intro.md) ·
+[繁體中文](./docs/zh-Hant/intro.md) ·
+[日本語](./docs/ja/intro.md) ·
+[한국어](./docs/ko/intro.md) ·
+[Français](./docs/fr/intro.md) ·
+[Español](./docs/es/intro.md) ·
+[Русский](./docs/ru/intro.md) ·
+[العربية](./docs/ar/intro.md) ·
+[Deutsch](./docs/de/intro.md) ·
+[Português](./docs/pt/intro.md)
+
+</div>
 <!-- markdownlint-enable MD033 MD041 MD036 -->
 
 `docs.celestia.world` is the *why* layer of the celestia-island ecosystem: it
